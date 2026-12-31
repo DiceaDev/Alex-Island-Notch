@@ -278,13 +278,13 @@ public class PlannerBoardTests
     public void Old_reminders_move_to_the_notepad_without_losing_anything()
     {
         var loaded = JsonSerializer.Deserialize<PlannerBoard>(
-            """{"reminders":[{"id":"a","text":"nuevas aperturas para Alvi"},{"id":"b","text":"Pagar licencia","done":true}]}""")!.Normalize();
+            """{"reminders":[{"id":"a","text":"revisar propuesta para Cliente Demo"},{"id":"b","text":"Pagar licencia","done":true}]}""")!.Normalize();
 
-        Assert.Equal("nuevas aperturas para Alvi\n✓ Pagar licencia", loaded.Notepad);
+        Assert.Equal("revisar propuesta para Cliente Demo\n✓ Pagar licencia", loaded.Notepad);
         Assert.Empty(loaded.Reminders);
 
         loaded.Normalize(); // cargar de nuevo no las duplica
-        Assert.Equal("nuevas aperturas para Alvi\n✓ Pagar licencia", loaded.Notepad);
+        Assert.Equal("revisar propuesta para Cliente Demo\n✓ Pagar licencia", loaded.Notepad);
     }
 
     [Fact]

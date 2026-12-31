@@ -50,7 +50,7 @@ public class BluetoothBatteryTests
 
     [Fact]
     public void Connected_devices_without_battery_are_not_listed()
-        => Assert.Empty(BluetoothBattery.Combine([new(@"BTHENUM\DEV_B8EA98B809D7\8&1", Guid.NewGuid(), "Diego", true, null)]));
+        => Assert.Empty(BluetoothBattery.Combine([new(@"BTHENUM\DEV_001122334455\8&1", Guid.NewGuid(), "Equipo de prueba", true, null)]));
 
     [Fact]
     public void Several_devices_are_sorted_by_name()
