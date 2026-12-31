@@ -1,0 +1,2 @@
+Ventana: 0x30192
+Composición lista.

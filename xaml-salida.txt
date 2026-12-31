@@ -1,0 +1,3 @@
+XAML inicializado.
+Ventana: 0x40192
+Contenido XAML asignado.
